@@ -18,4 +18,4 @@ To clean and prepare a raw Netflix dataset by identifying missing values, checki
 The dataset was cleaned and prepared for further analysis.
 
 ## Files
-- `Netflix_Cleaned_Dataset.xlsx` – Cleaned dataset.
+- `netflix_Cleaned_Dataset.xlsx` – Cleaned dataset.
